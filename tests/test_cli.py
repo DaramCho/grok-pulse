@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import httpx
@@ -13,6 +14,13 @@ from grok_pulse.cli import app
 from grok_pulse.client import XAIClient
 from tests.conftest import response_payload, sample_usage
 
+_ANSI = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
+
+
+def _plain(text: str) -> str:
+    """Drop ANSI color codes. Typer styles each segment of ``--dry-run`` separately."""
+    return _ANSI.sub("", text)
+
 
 def test_version_and_help(runner):
     version = runner.invoke(app, ["--version"])
@@ -22,7 +30,7 @@ def test_version_and_help(runner):
     assert short.exit_code == 0
     help_result = runner.invoke(app, ["--help"])
     assert help_result.exit_code == 0
-    text = help_result.stdout
+    text = _plain(help_result.stdout)
     assert "--dry-run" in text
     assert "--mock" in text
     assert "--topic" in text
@@ -30,7 +38,7 @@ def test_version_and_help(runner):
     assert "web_search" in text
     dash_h = runner.invoke(app, ["-h"])
     assert dash_h.exit_code == 0
-    assert "--config" in dash_h.stdout
+    assert "--config" in _plain(dash_h.stdout)
 
 
 def test_dry_run_never_constructs_a_client(runner, tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
