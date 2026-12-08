@@ -1,0 +1,24 @@
+# grok-pulse example configuration.
+# Run: grok-pulse --config examples/pulse.toml --dry-run
+
+model = "grok-4.7"
+lookback_days = 7
+output_dir = "briefings"
+format = "both"
+timeout_seconds = 180
+retries = 2
+max_turns = 4
+
+# Applied to a topic only when that topic does not set its own handles.
+x_handles = []
+keywords = []
+
+[[topics]]
+name = "AI agents"
+keywords = ["coding agents", "computer use"]
+x_handles = ["OpenAI", "AnthropicAI"]
+
+[[topics]]
+name = "HBM memory"
+keywords = ["HBM", "high bandwidth memory"]
+x_handles = ["SKHynix"]

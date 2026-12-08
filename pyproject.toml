@@ -1,0 +1,83 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grok-pulse"
+version = "0.1.0"
+description = "Daily technology and market research briefings from the xAI Grok API, with live X and web context."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "DaramCho" }]
+keywords = ["grok", "xai", "cli", "research", "briefing", "x"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: News/Diary",
+]
+dependencies = [
+  "httpx>=0.27,<1",
+  "pydantic>=2.6,<3",
+  "pyyaml>=6.0",
+  "rich>=13.7",
+  "tomli>=2.0.1; python_version < '3.11'",
+  "typer>=0.12,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "respx>=0.21",
+  "ruff>=0.8",
+]
+
+[project.scripts]
+grok-pulse = "grok_pulse.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/DaramCho/grok-pulse"
+Repository = "https://github.com/DaramCho/grok-pulse"
+Changelog = "https://github.com/DaramCho/grok-pulse/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/DaramCho/grok-pulse#readme"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grok_pulse"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src/grok_pulse",
+  "tests",
+  "examples",
+  "docs",
+  "README.md",
+  "LICENSE",
+  "CHANGELOG.md",
+  "pyproject.toml",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# Typer declares options with typer.Option() in the signature. That is the
+# supported API, and B008 would flag every flag. E501 is left to the formatter;
+# remaining hits are long strings and signatures the formatter does not wrap.
+ignore = ["B008", "E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["grok_pulse", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

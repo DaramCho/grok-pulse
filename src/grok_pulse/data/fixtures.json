@@ -1,0 +1,148 @@
+{
+  "ai agents": {
+    "topic": {
+      "headline": "Coding agents are being bought as workflow, not as a demo",
+      "summary": "Illustrative fixture, not a live search. Over this window the sample narrative is that tool-using coding agents moved from chat sidebars into ticket-to-pull-request loops. Teams are comparing how long an agent can work before a human has to take the diff, and the spend conversation has shifted from seat price to tokens per merged change. Evidence outside this fixture should be treated as unknown.",
+      "key_developments": [
+        {
+          "title": "Agent runtimes grow a review step",
+          "detail": "Sample development: product notes in the fixture describe coding agents that open a branch, run the test suite, and stop for a human review instead of pushing straight to main. The interesting change is the checkpoint, not the model name.",
+          "source_urls": ["https://openai.com/index/", "https://www.anthropic.com/news"]
+        },
+        {
+          "title": "Eval talk moves to task completion",
+          "detail": "Sample development: the fixture's commentary says buyers are asking for completion rate on a private ticket set, not a public leaderboard score. Thin evidence is called thin rather than filled in.",
+          "source_urls": ["https://simonwillison.net/"]
+        }
+      ],
+      "x_discussion": {
+        "sentiment": "mixed",
+        "summary": "Sample sentiment from the fixture: builders on X are enthusiastic about agents that close small, well-specified issues, and skeptical about unattended runs on large repos. The split is practical rather than tribal.",
+        "notable_posts": [
+          {
+            "author": "OpenAI",
+            "summary": "Placeholder post: a product clip of an agent turning a bug report into a reviewed pull request. Not a live post.",
+            "url": "https://x.com/OpenAI",
+            "engagement": "sample"
+          },
+          {
+            "author": "AnthropicAI",
+            "summary": "Placeholder post: a thread on keeping a human in the loop when an agent edits production code. Not a live post.",
+            "url": "https://x.com/AnthropicAI",
+            "engagement": "sample"
+          }
+        ]
+      },
+      "market_signals": [
+        {
+          "signal": "Budget line moving from seats to usage",
+          "detail": "Sample signal: the fixture frames enterprise interest as a usage budget (tokens and tool calls per merged change) sitting next to existing IDE seats. Direction is illustrative.",
+          "direction": "up"
+        },
+        {
+          "signal": "Services firms packaging agent ops",
+          "detail": "Sample signal: integrators in the fixture are selling the eval harness and the review policy, not a model resale. Treat the pace as unclear until a live run.",
+          "direction": "unclear"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/",
+          "title": "OpenAI news index",
+          "kind": "web"
+        },
+        {
+          "url": "https://www.anthropic.com/news",
+          "title": "Anthropic news",
+          "kind": "web"
+        }
+      ]
+    },
+    "citations": [
+      "https://openai.com/index/",
+      "https://x.com/OpenAI"
+    ],
+    "annotations": [
+      {
+        "url": "https://x.com/AnthropicAI",
+        "title": "1"
+      }
+    ],
+    "search_sources": [
+      {
+        "url": "https://simonwillison.net/",
+        "title": "Simon Willison's weblog"
+      }
+    ]
+  },
+  "hbm memory": {
+    "topic": {
+      "headline": "HBM supply stays the constraint behind accelerator shipments",
+      "summary": "Illustrative fixture, not a live search. The sample story for this window is familiar and still the one buyers ask about: high-bandwidth memory is allocated before the accelerator that uses it is booked, and the argument on X is about who is sold out rather than about a new architecture. No price or shipment figure in this fixture should be quoted as fact.",
+      "key_developments": [
+        {
+          "title": "Allocation talk stays ahead of the roadmap",
+          "detail": "Sample development: fixture notes describe buyers asking suppliers for 2026 HBM allocation before they finalize accelerator orders. The point of the sample is the sequencing, not a specific contract.",
+          "source_urls": ["https://www.trendforce.com/", "https://www.semianalysis.com/"]
+        },
+        {
+          "title": "Packaging, not wafer starts, is the quoted bottleneck",
+          "detail": "Sample development: the fixture's industry pages keep pointing at advanced packaging and HBM stacking yield, rather than at a shortage of logic wafers, as the line item that slips a shipment.",
+          "source_urls": ["https://www.trendforce.com/"]
+        }
+      ],
+      "x_discussion": {
+        "sentiment": "cautious",
+        "summary": "Sample sentiment: posts in the fixture are cautious. Traders and engineers argue about how tight HBM is, and they quote suppliers more than they celebrate a product launch.",
+        "notable_posts": [
+          {
+            "author": "SKHynix",
+            "summary": "Placeholder post: a supplier update on HBM packaging capacity. Not a live post and not a quote.",
+            "url": "https://x.com/SKHynix",
+            "engagement": "sample"
+          }
+        ]
+      },
+      "market_signals": [
+        {
+          "signal": "Accelerator schedules follow memory",
+          "detail": "Sample signal: the fixture treats HBM availability as a leading indicator for when accelerator racks actually ship. The direction is up for attention, not a price call.",
+          "direction": "up"
+        },
+        {
+          "signal": "No clean read on spot pricing",
+          "detail": "Sample signal: the fixture deliberately does not invent a contract price. A live run is what would attach a sourced number, or say that the number was not public.",
+          "direction": "unclear"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.trendforce.com/",
+          "title": "TrendForce",
+          "kind": "web"
+        },
+        {
+          "url": "https://www.semianalysis.com/",
+          "title": "SemiAnalysis",
+          "kind": "web"
+        }
+      ]
+    },
+    "citations": [
+      "https://www.trendforce.com/",
+      "https://x.com/SKHynix"
+    ],
+    "annotations": [
+      {
+        "url": "https://www.semianalysis.com/",
+        "title": "SemiAnalysis"
+      }
+    ],
+    "search_sources": [
+      {
+        "url": "https://www.trendforce.com/",
+        "title": "TrendForce"
+      }
+    ]
+  }
+}
